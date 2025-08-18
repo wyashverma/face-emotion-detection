@@ -31,6 +31,7 @@ Run the notebook to train a CNN model on FER-2013 dataset:
 jupyter notebook trainmodel-checkpoint.ipynb
 
 This will generate the trained files: 
+
 facialemotionmodel.json 
 facialemotionmodel.h5 
 
