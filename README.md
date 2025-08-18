@@ -1,7 +1,15 @@
-Installation 
+Face Emotion Detection
 
-Clone the repository 
-git clone https://github.com/your-username/face-emotion-detection.git 
+A deep learning project for **real-time human emotion detection** using CNNs and OpenCV.  
+This model can classify emotions: **Angry, Disgust, Fear, Happy, Neutral, Sad, Surprise**.
+
+---
+
+ Installation
+
+Clone the repository
+
+git clone https://github.com/wyashverma/face-emotion-detection.git 
 cd face-emotion-detection 
 
 Create virtual environment (optional but recommended) 
