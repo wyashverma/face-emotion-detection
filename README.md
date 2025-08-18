@@ -43,7 +43,6 @@ This will start your webcam and display detected emotions in real-time.
 Dataset 
 
 FER-2013 Dataset
-
 Contains 35,000+ labeled facial expression images (48x48 grayscale).
 
 Tech Stack 
